@@ -46,7 +46,7 @@ The board starts in manual mode with the drive disabled. Set the knob to minimum
 | PA2 | Start the profile from stage one if enabled | Reverse direction |
 | USER | Enter or exit settings | Same as a tap |
 
-**LEDs** · 🟢 Main loop heartbeat · 🟠 Automatic mode · 🔴 Drive enabled · 🔵 Settings
+**LEDs** · Green - Main loop heartbeat · Orange - Automatic mode · Red - Drive enabled · Blue - Settings
 
 ## Adjusting the three parameters
 
