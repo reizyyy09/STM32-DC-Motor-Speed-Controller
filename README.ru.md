@@ -4,6 +4,22 @@
 
 Курсовая работа по разработке регулятора скорости двигателя постоянного тока с плавным разгоном.
 
+## Схемы проекта
+
+[![Принципиальная схема](docs/diagrams/buttons/circuit-ru.svg)](docs/diagrams/circuit.png) [![Поток данных](docs/diagrams/buttons/data-flow-ru.svg)](docs/diagrams/data-flow.png)
+
+[Чертёж КОМПАС-3D](docs/diagrams/circuit.cdw)
+
+### Алгоритмы управления
+
+[![Основной цикл](docs/diagrams/buttons/main-ru.svg)](docs/diagrams/main.png) [![Кнопки](docs/diagrams/buttons/buttons-ru.svg)](docs/diagrams/buttons.png)
+
+[![Ручной режим](docs/diagrams/buttons/manual-ru.svg)](docs/diagrams/manual.png) [![Автоматический цикл](docs/diagrams/buttons/automatic-ru.svg)](docs/diagrams/automatic.png)
+
+[![Разгон и торможение](docs/diagrams/buttons/ramp-ru.svg)](docs/diagrams/ramp.png) [![Реверс](docs/diagrams/buttons/reverse-ru.svg)](docs/diagrams/reverse.png)
+
+[![Настройка](docs/diagrams/buttons/settings-ru.svg)](docs/diagrams/settings.png) [![Экономичный режим](docs/diagrams/buttons/eco-ru.svg)](docs/diagrams/eco.png)
+
 ## Назначение
 
 Микроконтроллер STM32F407 считывает положение потенциометра через 12-разрядный АЦП и формирует ШИМ частотой 2 кГц с помощью таймера TIM3. Драйвер L298N управляет двигателем. Направление вращения задают два выхода GPIO.

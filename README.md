@@ -4,6 +4,22 @@
 
 Course project on smooth acceleration and speed control for a brushed DC motor.
 
+## Project diagrams
+
+[![Circuit schematic](docs/diagrams/buttons/circuit-en.svg)](docs/diagrams/circuit.png) [![Data flow](docs/diagrams/buttons/data-flow-en.svg)](docs/diagrams/data-flow.png)
+
+[KOMPAS-3D drawing](docs/diagrams/circuit.cdw)
+
+### Control algorithms
+
+[![Main loop](docs/diagrams/buttons/main-en.svg)](docs/diagrams/main.png) [![Buttons](docs/diagrams/buttons/buttons-en.svg)](docs/diagrams/buttons.png)
+
+[![Manual mode](docs/diagrams/buttons/manual-en.svg)](docs/diagrams/manual.png) [![Automatic cycle](docs/diagrams/buttons/automatic-en.svg)](docs/diagrams/automatic.png)
+
+[![Acceleration and braking](docs/diagrams/buttons/ramp-en.svg)](docs/diagrams/ramp.png) [![Reversal](docs/diagrams/buttons/reverse-en.svg)](docs/diagrams/reverse.png)
+
+[![Settings](docs/diagrams/buttons/settings-en.svg)](docs/diagrams/settings.png) [![Eco mode](docs/diagrams/buttons/eco-en.svg)](docs/diagrams/eco.png)
+
 ## Purpose
 
 The STM32F407 reads a potentiometer through a 12-bit ADC and generates a 2 kHz PWM signal with TIM3. An L298N driver powers the motor. Two GPIO outputs select the direction of rotation.
