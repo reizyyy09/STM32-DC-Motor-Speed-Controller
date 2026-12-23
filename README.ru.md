@@ -8,8 +8,6 @@
 
 [![Принципиальная схема](docs/diagrams/buttons/circuit-ru.svg)](docs/diagrams/circuit.png) [![Поток данных](docs/diagrams/buttons/data-flow-ru.svg)](docs/diagrams/data-flow.png)
 
-[Чертёж КОМПАС-3D](docs/diagrams/circuit.cdw)
-
 ### Алгоритмы управления
 
 [![Основной цикл](docs/diagrams/buttons/main-ru.svg)](docs/diagrams/main.png) [![Кнопки](docs/diagrams/buttons/buttons-ru.svg)](docs/diagrams/buttons.png)

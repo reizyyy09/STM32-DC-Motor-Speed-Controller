@@ -8,8 +8,6 @@ Course project on smooth acceleration and speed control for a brushed DC motor.
 
 [![Circuit schematic](docs/diagrams/buttons/circuit-en.svg)](docs/diagrams/circuit.png) [![Data flow](docs/diagrams/buttons/data-flow-en.svg)](docs/diagrams/data-flow.png)
 
-[KOMPAS-3D drawing](docs/diagrams/circuit.cdw)
-
 ### Control algorithms
 
 [![Main loop](docs/diagrams/buttons/main-en.svg)](docs/diagrams/main.png) [![Buttons](docs/diagrams/buttons/buttons-en.svg)](docs/diagrams/buttons.png)
